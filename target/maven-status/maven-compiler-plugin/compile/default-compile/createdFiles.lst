@@ -1,0 +1,11 @@
+com/stackly/inventory/management/entity/Product$ProductBuilder.class
+com/stackly/inventory/management/service/ProductService.class
+com/stackly/inventory/management/exception/ResourceNotFoundException.class
+com/stackly/inventory/management/exception/GlobalExceptionHandler.class
+com/stackly/inventory/management/InventoryManagementApplication.class
+com/stackly/inventory/management/service/impl/ProductServiceImpl.class
+com/stackly/inventory/management/controller/ProductController.class
+com/stackly/inventory/management/entity/Product.class
+com/stackly/inventory/management/dto/ProductDto$ProductDtoBuilder.class
+com/stackly/inventory/management/repository/ProductRepository.class
+com/stackly/inventory/management/dto/ProductDto.class
